@@ -125,7 +125,7 @@ Three months of practical experience focused on UI/UX design.
 ## 🤝 Let's Connect
 
 - **Portfolio:** [View my portfolio](https://terrykrizz.github.io/Tobiloba-Portfolio/)
-- **Email:** [Afrokany@gmail.com](mailto:Afrokany@gmail.com)
+- **Email:** [Tobilobaoluwagbemi332@gmail.com](mailto:Tobilobaoluwagbemi332@gmail.com)
 
 <p align="center">
   <strong>Building useful digital experiences, one project at a time.</strong>

@@ -9,7 +9,7 @@ Full-Stack Web Developer | Computer Science Student | UI/UX Enthusiast
   <a href="https://terrykrizz.github.io/Tobiloba-Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.linkedin.com/in/tobiloba-emmanuel-0064b1444/">
+  <a href="https://www.linkedin.com/in/tobiloba-emmanuel/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://terrykrizz.github.io/Tobiloba-Portfolio/assets/cv/Tobiloba-Emmanuel-CV.pdf">
@@ -131,7 +131,7 @@ Three months of practical experience focused on UI/UX design.
 ## 🤝 Let's Connect
 
 - **Portfolio:** [View my portfolio](https://terrykrizz.github.io/Tobiloba-Portfolio/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/tobiloba-emmanuel-0064b1444/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/tobiloba-emmanuel/)
 - **Developer CV:** [Download my CV](https://terrykrizz.github.io/Tobiloba-Portfolio/assets/cv/Tobiloba-Emmanuel-CV.pdf)
 - **Email:** [Tobilobaoluwagbemi332@gmail.com](mailto:Tobilobaoluwagbemi332@gmail.com)
 
